@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Umumiy klinik, bioximik, gormonal va immunologik tahlillar hamda tezkor ishonchli natijalar.">
+    <title>Diagnostika va Laboratoriya — Salomatlik Poliklinikasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✚</span>
+                <span>SALOMATLIK</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="">Bosh sahifa</a>
+                <a href="index.html#services" class="active">Xizmatlar</a>
+                <a href="shifokorlar.html" class="">Shifokorlar</a>
+                <a href="qabul.html" class="">Onlayn qabul</a>
+                <a href="index.html#contact" class="">Aloqa</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="qabul.html" class="btn btn-primary btn-sm">Qabulga yozilish</a>
+                <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Bosh sahifa</a>
+                    <span>/</span>
+                    <a href="index.html#services">Xizmatlar</a>
+                    <span>/</span>
+                    <span>Diagnostika va Laboratoriya</span>
+                </div>
+                <h1>🧪 Diagnostika va Laboratoriya</h1>
+                <p>Umumiy klinik, bioximik, gormonal va immunologik tahlillar hamda tezkor ishonchli natijalar.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container detail-grid">
+                <div>
+                    <div class="content-card">
+                        <h2>Bo'lim haqida</h2>
+                        <p>Poliklinika laboratoriyasi zamonaviy avtomatlashtirilgan analizatorlar bilan jihozlangan. Ko'pchilik tahlil natijalari o'sha kunning o'zida tayyor bo'ladi va shifokor sharhi bilan taqdim etiladi.</p>
+                        <h3 style="font-size:1.05rem; margin-top:20px; margin-bottom:8px;">Tahlil topshirishga tayyorgarlik qoidalari</h3>
+                        <ul class="check-list">
+                            <li>Tahlildan 8–12 soat oldin ovqatlanmaslik (och qoringa)</li>
+                            <li>Ertalab faqat toza gazsiz suv ichish mumkin</li>
+                            <li>Tahlildan bir kun oldin yog'li taomlardan tiyilish</li>
+                            <li>Jismoniy zo'riqish va stressdan saqlanish</li>
+                            <li>Doimiy dori ichsangiz, shifokorni ogohlantiring</li>
+                            <li>Natijalar 2–6 soat ichida tayyor bo'ladi</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h2>Xizmatlar va narxlar ro'yxati</h2>
+                        <table class="price-table">
+                            <thead>
+                                <tr>
+                                    <th>Xizmat nomi</th>
+                                    <th>Narxi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Umumiy qon tahlili (OAK)</td><td>50 000 so'm</td></tr>
+                                <tr><td>Umumiy peshob tahlili (OAM)</td><td>40 000 so'm</td></tr>
+                                <tr><td>Qonda qand (glyukoza) miqdori</td><td>35 000 so'm</td></tr>
+                                <tr><td>Bioximik tahlil (jigar va buyrak sinamalari)</td><td>140 000 so'm</td></tr>
+                                <tr><td>Qalqonsimon bez gormonlari (TTG, T4)</td><td>160 000 so'm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="content-card">
+                        <h2>Bo'lim shifokorlari</h2>
+                        <div class="doctors-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+
+                        <article class="doctor-card">
+                            <div class="doctor-top">
+                                <div class="doctor-avatar av-indigo">TA</div>
+                                <div>
+                                    <span class="doctor-role">Diagnostika va Laboratoriya</span>
+                                    <h3 class="doctor-name">Toshmatov Azizbek</h3>
+                                    <div class="doctor-exp">7 yillik tajriba • Lab shifokori</div>
+                                </div>
+                            </div>
+                            <div class="doctor-details">
+                                <div><span>Qabul vaqti</span><strong>Dush–Shan, 07:30–14:30</strong></div>
+                                <div><span>Narxi</span><strong>50 000 so'mdan</strong></div>
+                            </div>
+                            <div class="doctor-actions">
+                                <button type="button" class="btn btn-outline btn-sm" onclick="openDoctorModal('toshmatov-azizbek')">Batafsil</button>
+                                <a href="qabul.html?dept=laboratoriya&doctor=Toshmatov%20Azizbek" class="btn btn-primary btn-sm">Qabulga yozilish</a>
+                            </div>
+                        </article>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="sidebar-card">
+                    <h3 style="font-size:1.15rem; margin-bottom:14px;">Bo'lim ma'lumotlari</h3>
+                    <div class="info-row"><span>Ish vaqti</span><strong>Dush–Shan, 07:30 – 14:30</strong></div>
+                    <div class="info-row"><span>Joylashuv</span><strong>105-xona (1-qavat)</strong></div>
+                    <div class="info-row"><span>Telefon</span><strong>+998 90 123 45 67</strong></div>
+                    <div class="info-row"><span>Qabul turi</span><strong>Jonli va Onlayn</strong></div>
+                    <a href="qabul.html?dept=laboratoriya" class="btn btn-primary" style="width:100%; margin-bottom:10px;">Qabulga yozilish →</a>
+                    <a href="index.html#services" class="btn btn-outline" style="width:100%;">← Barcha xizmatlar</a>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Shifokor batafsil ma'lumot modali -->
+    <div class="modal-backdrop" id="doctorModal" role="dialog" aria-modal="true" aria-label="Shifokor ma'lumotlari">
+        <div class="modal-box">
+            <button type="button" class="modal-close" onclick="closeDoctorModal()" aria-label="Yopish">×</button>
+            <div id="doctorModalBody"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">✚</span>
+                        <span>SALOMATLIK</span>
+                    </a>
+                    <p>Poliklinika xizmatlari va shifokorlar haqida zamonaviy axborot portali. Sifatli diagnostika, tajribali mutaxassislar va qulay onlayn navbat.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bo'limlar</h4>
+                    <ul>
+                        <li><a href="terapevt.html">Terapevt</a></li>
+                        <li><a href="kardiolog.html">Kardiolog</a></li>
+                        <li><a href="stomatolog.html">Stomatolog</a></li>
+                        <li><a href="laboratoriya.html">Laboratoriya</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="shifokorlar.html">Shifokorlar ro'yxati</a></li>
+                        <li><a href="qabul.html">Onlayn qabulga yozilish</a></li>
+                        <li><a href="index.html#faq">Ko'p so'raladigan savollar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li>📍 Andijon shahri, Bobur shoh ko'chasi</li>
+                        <li>📞 +998 90 123 45 67</li>
+                        <li>🕒 Dush–Shan: 08:00 – 19:00</li>
+                        <li>✉️ info@salomatlik-poliklinika.uz</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Salomatlik poliklinikasi. Barcha huquqlar himoyalangan.</span>
+                <span>Web dasturlashga kirish — Mustaqil ta'lim loyihasi</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
