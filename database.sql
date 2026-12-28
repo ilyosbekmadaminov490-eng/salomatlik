@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS salomatlik_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE salomatlik_db;
+CREATE TABLE IF NOT EXISTS appointments (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ full_name VARCHAR(150) NOT NULL,
+ phone VARCHAR(30) NOT NULL,
+ department VARCHAR(50) NOT NULL,
+ doctor VARCHAR(150) NOT NULL,
+ appointment_date DATE NOT NULL,
+ appointment_time TIME NOT NULL,
+ note TEXT NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
